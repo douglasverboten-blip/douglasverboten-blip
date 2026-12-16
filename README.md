@@ -11,3 +11,4 @@ Desenvolvedor júnior em formação, de Porto Alegre/RS, focado em
 ## Projetos
 - **api-estoque-fastapi** — API REST de estoque com FastAPI e validação Pydantic
 - **organiza-downloads** — script Python que organiza arquivos por tipo, com dry-run
+- **tracker-propostas-freelance** — painel web (React + TypeScript, com apoio de IA) para acompanhar propostas freelance, respostas e meta semanal
