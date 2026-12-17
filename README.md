@@ -1,7 +1,8 @@
 # Olá, eu sou o Douglas Garcia 👋
 
-Desenvolvedor júnior em formação, de Porto Alegre/RS, focado em
-**Python, SQL e IA aplicada à automação de processos**.
+Desenvolvedor independente, de Porto Alegre/RS, focado em
+**arquitetura de sistemas voltados à análise de vulnerabilidades e à
+prevenção de ataques, com uso de IA**.
 
 - 🎓 Engenharia de Software (Estácio, pausado) · Cisco Python Essentials 1 (2025) · Google Data Analytics
 - 🔐 Redes de computadores (IFRS, 2026) e segurança cibernética (IBSEC, 2024)
